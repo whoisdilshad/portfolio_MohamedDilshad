@@ -18,3 +18,5 @@ If you are developing a production application, we recommend using TypeScript wi
 
 Github Repository Link: https://github.com/whoisdilshad/portfolio_MohamedDilshad.git
 
+Neflify Deployed Link: shiny-crostata-72decd.netlify.app
+
