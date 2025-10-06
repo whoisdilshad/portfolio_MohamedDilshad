@@ -43,4 +43,19 @@ function Footer() {
 
 }
 
+function App(){
+  return(
+    <div className="container">
+      <Header />
+      <main>
+        <AboutMe/>
+        <Projects/>
+      </main>
+      <Footer />
+    </div>
+  )
+}
+
+
+
 export default App
